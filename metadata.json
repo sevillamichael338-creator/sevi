@@ -1,0 +1,8 @@
+{
+  "name": "Entrenamiento Élite Carrera Docente 2026–2027 | Consultoría Miguel Sevilla",
+  "description": "Plataforma psicométrica y académica de alta exigencia para la preparación del Concurso Público de Méritos de Carrera Docente en Colombia (Decreto 1278, Procesos 2917 a 3006 CNSC-MEN), con simulacros sin repetición en Lectura Crítica, Razonamiento Cuantitativo y juicios situacionales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

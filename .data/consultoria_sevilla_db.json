@@ -1,0 +1,206 @@
+{
+  "evaluados": [
+    {
+      "id": "79845123",
+      "fullName": "Diana Marcela Quintero Peña",
+      "email": "diana.quintero@matematicas.edu.co",
+      "phone": "3008914421",
+      "cohort": "Cohorte 2026-II · ETC Valle del Cauca",
+      "targetCargoId": "DOCENTE_MATEMATICAS",
+      "notes": "Nueva inscripción. Pendiente primer diagnóstico completo de 15 preguntas.",
+      "status": "activo",
+      "createdAt": "2026-12-08T14:28:22.445Z",
+      "updatedAt": "2026-12-11T15:56:30.313Z",
+      "seenQuestionIds": [],
+      "seenFamilyIds": []
+    },
+    {
+      "id": "1045678901",
+      "fullName": "Carlos Andrés Mendoza Ortiz",
+      "email": "cmendoza.directivo@educacion.co",
+      "phone": "3157723409",
+      "cohort": "Cohorte 2026-I · Directivos Nacional",
+      "targetCargoId": "DIRECTIVO_RECTOR",
+      "notes": "Aspirante a Rector. Meta: consolidar puntaje superior a 75,00 en prueba eliminatoria.",
+      "status": "activo",
+      "createdAt": "2026-11-27T14:28:22.445Z",
+      "updatedAt": "2026-12-08T14:28:22.445Z",
+      "seenQuestionIds": [
+        "LC-EST-05",
+        "LC-EST-06",
+        "RC-EST-05",
+        "RC-EST-06",
+        "PG-DIR-01"
+      ],
+      "seenFamilyIds": [
+        "FAM-LC-AUTONOMIA",
+        "FAM-LC-TEXTO-JURIDICO",
+        "FAM-RC-SUFICIENCIA",
+        "FAM-RC-COHORTES",
+        "FAM-PG-GUIA34"
+      ]
+    },
+    {
+      "id": "1098765432",
+      "fullName": "Laura Camila Restrepo Gómez",
+      "email": "laura.restrepo@docentes.edu.co",
+      "phone": "3104589210",
+      "cohort": "Cohorte 2026-I · ETC Antioquia",
+      "targetCargoId": "DOCENTE_PRIMARIA",
+      "notes": "Fuerte en comprensión literal; reforzar inferencia crítica y tasas proporcionales.",
+      "status": "activo",
+      "createdAt": "2026-11-23T14:28:22.445Z",
+      "updatedAt": "2026-12-09T14:28:22.445Z",
+      "seenQuestionIds": [
+        "LC-EST-01",
+        "LC-EST-02",
+        "RC-EST-01",
+        "RC-EST-02",
+        "CC-EST-01",
+        "LC-EST-03",
+        "LC-EST-04",
+        "RC-EST-03",
+        "RC-EST-04",
+        "PG-EST-01"
+      ],
+      "seenFamilyIds": [
+        "FAM-LC-EVALUACION",
+        "FAM-LC-POLITICA-ED",
+        "FAM-RC-PONDERACION",
+        "FAM-RC-TASA-DESERCION",
+        "FAM-CC-LEY1620",
+        "FAM-LC-EPISTEMOLOGIA",
+        "FAM-LC-DATOS-PISA",
+        "FAM-RC-PRESUPUESTO-SGP",
+        "FAM-RC-PROBABILIDAD-OPEC",
+        "FAM-PG-DECRETO1290"
+      ]
+    }
+  ],
+  "simulacros": [
+    {
+      "id": "SIM-SEED-1002",
+      "evaluadoId": "1098765432",
+      "cargoId": "DOCENTE_PRIMARIA",
+      "cargoTitle": "Docente de Aula – Educación Básica Primaria",
+      "cargoCategory": "DOCENTE_AULA",
+      "thresholdScore": 60,
+      "questionCount": 5,
+      "startedAt": "2026-12-09T14:28:22.445Z",
+      "completedAt": "2026-12-09T14:28:22.445Z",
+      "durationSeconds": 682,
+      "score": 80,
+      "correctCount": 4,
+      "passed": true,
+      "axisBreakdown": [
+        {
+          "axis": "lectura_critica",
+          "label": "Lectura Crítica",
+          "total": 2,
+          "correct": 2,
+          "percentage": 100
+        },
+        {
+          "axis": "razonamiento_cuantitativo",
+          "label": "Razonamiento Cuantitativo",
+          "total": 2,
+          "correct": 1,
+          "percentage": 50
+        },
+        {
+          "axis": "pedagogia_gestion",
+          "label": "Pedagogía y Gestión Normativa",
+          "total": 1,
+          "correct": 1,
+          "percentage": 100
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "SIM-SEED-2001",
+      "evaluadoId": "1045678901",
+      "cargoId": "DIRECTIVO_RECTOR",
+      "cargoTitle": "Directivo Docente – Rector",
+      "cargoCategory": "DIRECTIVO_DOCENTE",
+      "thresholdScore": 70,
+      "questionCount": 5,
+      "startedAt": "2026-12-08T14:28:22.445Z",
+      "completedAt": "2026-12-08T14:28:22.445Z",
+      "durationSeconds": 810,
+      "score": 80,
+      "correctCount": 4,
+      "passed": true,
+      "axisBreakdown": [
+        {
+          "axis": "lectura_critica",
+          "label": "Lectura Crítica",
+          "total": 2,
+          "correct": 2,
+          "percentage": 100
+        },
+        {
+          "axis": "razonamiento_cuantitativo",
+          "label": "Razonamiento Cuantitativo",
+          "total": 2,
+          "correct": 1,
+          "percentage": 50
+        },
+        {
+          "axis": "pedagogia_gestion",
+          "label": "Pedagogía y Gestión Normativa",
+          "total": 1,
+          "correct": 1,
+          "percentage": 100
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "SIM-SEED-1001",
+      "evaluadoId": "1098765432",
+      "cargoId": "DOCENTE_PRIMARIA",
+      "cargoTitle": "Docente de Aula – Educación Básica Primaria",
+      "cargoCategory": "DOCENTE_AULA",
+      "thresholdScore": 60,
+      "questionCount": 5,
+      "startedAt": "2026-12-02T14:28:22.445Z",
+      "completedAt": "2026-12-02T14:28:22.445Z",
+      "durationSeconds": 745,
+      "score": 60,
+      "correctCount": 3,
+      "passed": true,
+      "axisBreakdown": [
+        {
+          "axis": "lectura_critica",
+          "label": "Lectura Crítica",
+          "total": 2,
+          "correct": 1,
+          "percentage": 50
+        },
+        {
+          "axis": "razonamiento_cuantitativo",
+          "label": "Razonamiento Cuantitativo",
+          "total": 2,
+          "correct": 1,
+          "percentage": 50
+        },
+        {
+          "axis": "competencias_ciudadanas",
+          "label": "Competencias Ciudadanas y Blandas",
+          "total": 1,
+          "correct": 1,
+          "percentage": 100
+        }
+      ],
+      "items": []
+    }
+  ],
+  "deletedEvaluados": {
+    "88776655": "2026-12-12T13:08:10.455Z",
+    "9988776655": "2026-12-11T15:37:15.192Z"
+  },
+  "deletedSimulacros": {
+    "SIM-TEST-FINISH-01": "2026-12-11T15:56:30.313Z"
+  }
+}
